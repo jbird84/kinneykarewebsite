@@ -201,8 +201,7 @@ export default function Home() {
                 See what customers say on Google.
               </h2>
               <p className="mt-3 max-w-xl leading-relaxed">
-                Read reviews from people we&apos;ve helped around {SITE.address.city}. Had a repair with us? A
-                quick review helps your neighbors find us.
+                Had a repair with us? A quick review helps others find us.
               </p>
             </div>
             <div className="flex shrink-0 flex-wrap gap-3">
