@@ -1,0 +1,10 @@
+// Cloudflare Workers settings: serve the static export in ./out.
+// _redirects and _headers in that folder are applied automatically.
+{
+  "name": "kinneykarewebsite",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  }
+}
