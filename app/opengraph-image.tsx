@@ -3,6 +3,8 @@ import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { SITE, formatPrice } from "./lib/site";
 
+export const dynamic = "force-static";
+
 // The picture shown when a KinneyKare link is shared in a text or on Facebook
 export const alt = `${SITE.name}: computer and iPhone repair in ${SITE.address.city}, MO`;
 export const size = { width: 1200, height: 630 };

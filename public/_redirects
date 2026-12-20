@@ -1,0 +1,19 @@
+# Old WordPress addresses (2017–2026). They point at the new pages so links
+# and search results that still use them keep working and keep their credit.
+/pc-repair                                    /computer-repair  301
+/pc-repair/                                   /computer-repair  301
+/data-recovery                                /iphone-repair    301
+/data-recovery/                               /iphone-repair    301
+/about-us                                     /#about           301
+/about-us/                                    /#about           301
+/contact-us                                   /contact          301
+/contact-us/                                  /contact          301
+/free-custom-website-design-small-business    /                 301
+/free-custom-website-design-small-business/   /                 301
+/feed                                         /                 301
+/feed/                                        /                 301
+/comments/feed                                /                 301
+/comments/feed/                               /                 301
+
+# Anything else WordPress served (uploads, wp-admin, wp-login.php)
+/wp-*                                         /                 301
