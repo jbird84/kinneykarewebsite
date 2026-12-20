@@ -72,6 +72,12 @@ export default function ContactPage() {
               </li>
               <li>The shop is appointment only. Please call or text before coming by.</li>
               <li>We repair Mac and Windows computers and iPhones. No tablets or Android devices.</li>
+              <li>
+                See what customers say in our{" "}
+                <a href={SITE.mapsUrl} className="text-accent underline underline-offset-2">Google reviews</a>, or{" "}
+                <a href={SITE.reviewUrl} className="text-accent underline underline-offset-2">leave one</a> after
+                your repair.
+              </li>
             </ul>
           </div>
         </section>

@@ -17,8 +17,10 @@ export const SITE = {
     state: "MO",
     zip: "63628",
   },
-  mapsUrl:
-    "https://www.google.com/maps/search/?api=1&query=7560+House+Rd+Bonne+Terre+MO+63628",
+  // The Google Business Profile: directions, hours and reviews
+  mapsUrl: "https://maps.google.com/?cid=12757728296201693582",
+  // Opens the "write a review" box on the profile
+  reviewUrl: "https://g.page/r/CY4pDcRKjgyxEAE/review",
   hours: "By appointment only",
   radiusMiles: 35,
   // Bonne Terre's town center, the middle of the service radius

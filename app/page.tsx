@@ -4,7 +4,7 @@ import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 import CallButtons from "./components/CallButtons";
 import FaqList from "./components/FaqList";
-import { ArrowIcon, CheckIcon, LaptopIcon, PinIcon, SmartphoneIcon } from "./components/Icons";
+import { ArrowIcon, CheckIcon, LaptopIcon, PinIcon, SmartphoneIcon, StarIcon } from "./components/Icons";
 import { SITE, TOWNS, ADDRESS_LINE, formatPrice } from "./lib/site";
 import { COMPUTER_SERVICES, IPHONE_SERVICES } from "./lib/services";
 import { FAQS } from "./lib/faq";
@@ -27,6 +27,8 @@ const STEPS = [
 
 const eyebrow = "font-mono text-xs uppercase tracking-[0.22em] text-accent";
 const sectionTitle = "mt-3 text-3xl font-semibold tracking-tight text-ink sm:text-4xl";
+const button =
+  "inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-[15px] font-semibold transition-colors";
 
 export default function Home() {
   return (
@@ -181,6 +183,35 @@ export default function Home() {
                 No shipping your device off and waiting weeks. You talk to the person who fixes it, you know the
                 price before any work starts, and you get it back working.
               </p>
+            </div>
+          </div>
+        </section>
+
+        {/* REVIEWS */}
+        <section id="reviews" className="mx-auto max-w-6xl scroll-mt-28 px-4 pt-16 sm:px-6 sm:pt-20">
+          <div className="flex flex-col gap-6 rounded-xl border border-line bg-surface p-7 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p className={eyebrow}>Reviews</p>
+              <h2 className="mt-3 flex items-center gap-2 text-2xl font-semibold tracking-tight text-ink sm:text-3xl">
+                <span className="flex text-sky" aria-hidden="true">
+                  {[0, 1, 2, 3, 4].map((i) => (
+                    <StarIcon key={i} className="size-5 fill-current" />
+                  ))}
+                </span>
+                See what customers say on Google.
+              </h2>
+              <p className="mt-3 max-w-xl leading-relaxed">
+                Read reviews from people we&apos;ve helped around {SITE.address.city}. Had a repair with us? A
+                quick review helps your neighbors find us.
+              </p>
+            </div>
+            <div className="flex shrink-0 flex-wrap gap-3">
+              <a href={SITE.mapsUrl} className={`${button} bg-sky text-night hover:bg-[#6cc9ff]`}>
+                Read our reviews
+              </a>
+              <a href={SITE.reviewUrl} className={`${button} border border-line bg-background text-ink hover:border-muted`}>
+                Leave a review
+              </a>
             </div>
           </div>
         </section>

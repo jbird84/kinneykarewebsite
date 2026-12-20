@@ -28,6 +28,11 @@ export default function SiteFooter() {
             <a href={SITE.mapsUrl} className="hover:text-on-night">{ADDRESS_LINE}</a>
           </p>
           <p>{SITE.hours}</p>
+          <p>
+            <a href={SITE.mapsUrl} className="hover:text-on-night">Google reviews</a>
+            {" · "}
+            <a href={SITE.reviewUrl} className="hover:text-on-night">Leave a review</a>
+          </p>
         </div>
 
         <div className="text-sm leading-7">

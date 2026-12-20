@@ -36,7 +36,8 @@ export function businessData() {
       geoMidpoint: { "@type": "GeoCoordinates", ...SITE.center },
       geoRadius: Math.round(SITE.radiusMiles * MILES_TO_METERS),
     },
-    sameAs: SITE.social,
+    hasMap: SITE.mapsUrl,
+    sameAs: [SITE.mapsUrl, ...SITE.social],
     makesOffer: [
       {
         "@type": "Offer",
