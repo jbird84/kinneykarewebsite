@@ -8,7 +8,7 @@ export default function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2.5">
-            <Image src="/images/logo-96.png" alt="" width={40} height={40} />
+            <Image src="/images/logo.svg" alt="" width={40} height={40} />
             <span className="text-lg font-semibold text-on-night">{SITE.name}</span>
           </div>
           <p className="mt-4 max-w-xs text-sm leading-relaxed">

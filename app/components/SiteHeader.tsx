@@ -15,7 +15,7 @@ export default function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-night-line bg-night/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Link href="/" className="flex items-center gap-2.5">
-          <Image src="/images/logo-96.png" alt="" width={36} height={36} priority />
+          <Image src="/images/logo.svg" alt="" width={36} height={36} priority />
           <span className="text-[17px] font-semibold tracking-tight text-on-night">{SITE.name}</span>
         </Link>
 

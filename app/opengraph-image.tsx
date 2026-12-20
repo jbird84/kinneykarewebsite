@@ -32,7 +32,7 @@ export default async function Image() {
           fontFamily: "sans-serif",
         }}
       >
-        <img src={logoSrc} width={300} height={300} alt="" />
+        <img src={logoSrc} width={280} height={280} alt="" />
         <div style={{ display: "flex", flexDirection: "column", flex: 1 }}>
           <div style={{ fontSize: 24, letterSpacing: 6, color: "#38b6ff" }}>
             {`${SITE.address.city.toUpperCase()}, MO · SINCE ${SITE.founded}`}

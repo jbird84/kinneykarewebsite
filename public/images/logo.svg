@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="KinneyKare">
+  <!-- Circuit chip with KinneyKare's mirrored KK -->
+  <g fill="#38b6ff">
+    <rect x="28" y="3" width="5" height="10" rx="1.5"/><rect x="47.5" y="3" width="5" height="10" rx="1.5"/><rect x="67" y="3" width="5" height="10" rx="1.5"/>
+    <rect x="28" y="87" width="5" height="10" rx="1.5"/><rect x="47.5" y="87" width="5" height="10" rx="1.5"/><rect x="67" y="87" width="5" height="10" rx="1.5"/>
+    <rect x="3" y="28" width="10" height="5" rx="1.5"/><rect x="3" y="47.5" width="10" height="5" rx="1.5"/><rect x="3" y="67" width="10" height="5" rx="1.5"/>
+    <rect x="87" y="28" width="10" height="5" rx="1.5"/><rect x="87" y="47.5" width="10" height="5" rx="1.5"/><rect x="87" y="67" width="10" height="5" rx="1.5"/>
+  </g>
+  <rect x="11" y="11" width="78" height="78" rx="14" fill="#0f1b2e" stroke="#38b6ff" stroke-width="3"/>
+  <g fill="#fff" transform="translate(20 20) scale(.6)">
+    <rect x="39" y="24" width="8" height="52" rx="1"/>
+    <rect x="53" y="24" width="8" height="52" rx="1"/>
+    <polygon points="39,46 39,54 17,76 7,76 33,50 7,24 17,24"/>
+    <polygon points="61,46 61,54 83,76 93,76 67,50 93,24 83,24"/>
+  </g>
+</svg>
